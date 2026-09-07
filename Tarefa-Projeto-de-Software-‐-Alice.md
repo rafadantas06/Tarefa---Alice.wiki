@@ -7,7 +7,7 @@ Integrantes do grupo:
 WIKI contendo itens da entrega pedidos na tarefa de Projeto de Software no Alice 3
 
 # 1) Storyboard
-<img width="1600" height="1266" alt="WhatsApp Image 2026-09-07 at 18 26 06" src="https://github.com/user-attachments/assets/6717b807-7137-401a-ac30-d951930cd2e0" />
+<img width="1500" height="1266" alt="WhatsApp Image 2026-09-07 at 18 26 06" src="https://github.com/user-attachments/assets/6717b807-7137-401a-ac30-d951930cd2e0" />
 
 # 2) Planejamento de Implementação
 <img width="876" height="484" alt="image" src="https://github.com/user-attachments/assets/2a2c24d0-c6d3-4851-ad4e-cb192098ec14" />
