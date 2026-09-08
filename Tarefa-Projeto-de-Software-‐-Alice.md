@@ -11,6 +11,29 @@ WIKI contendo itens da entrega pedidos na tarefa de Projeto de Software no Alice
 
 # 2) Planejamento de Implementação
 <img width="876" height="484" alt="image" src="https://github.com/user-attachments/assets/2a2c24d0-c6d3-4851-ad4e-cb192098ec14" />
+Planejamento da Implementação (Algoritmo)
+
+Configuração (Setup):
+
+Cenário: Rua/Vila (Ground, com o objeto Padaria posicionado na cena).
+Objetos (Instâncias): Josep e Andrey (da classe Personagem).
+
+Sequência Lógica (myFirstMethod):
+
+doInOrder (Orientação inicial)
+Josep vira (LEFT, 0.25) — se ajustando na cena.
+Andrey vira (RIGHT, 0.25) — fica de frente para o Josep.
+doInOrder (Pergunta e Resposta)
+Andrey diz "Olá, você sabe onde é a padaria?".
+Josep diz "Pegue em frente na próxima direita!".
+doInOrder (Agradecimento)
+Andrey diz "Ahh OK, obrigado, moço!".
+Josep vira (RIGHT, 0.25) — reage/observa o Andrey indo.
+doInOrder (Confusão e Partida)
+Andrey vira (RIGHT, 4.0) — gira confuso, "perdendo" o rumo.
+Andrey move FORWARD (10.0) — segue andando mesmo assim.
+doInOrder (Comentário final)
+Josep diz "Ele sempre faz isso! Ha ha!".
 
 
 # 3) Projeto Alice POO
