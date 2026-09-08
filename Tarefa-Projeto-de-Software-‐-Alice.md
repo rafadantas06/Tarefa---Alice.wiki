@@ -15,33 +15,39 @@ Planejamento da Implementação (Algoritmo)
 
 Configuração (Setup):
 
- - Cenário: Rua/Vila (Ground, com o objeto Padaria posicionado na cena).
+ - Cenário: Rua/Vila (Ground).
  - Objetos (Instâncias): Josep e Andrey (da classe Personagem).
 
 Sequência Lógica (myFirstMethod):
 
- 1 - doInOrder (Orientação inicial) 
+ 1 - doInOrder (Orientação inicial)
+ 
 Josep vira (LEFT, 0.25) — se ajustando na cena.
 Andrey vira (RIGHT, 0.25) — fica de frente para o Josep.
 
 
  2 - doInOrder (Pergunta e Resposta)
+
 Andrey diz "Olá, você sabe onde é a padaria?".
 Josep diz "Pegue em frente na próxima direita!".
 
 
  3 -doInOrder (Agradecimento)
+
 Andrey diz "Ahh OK, obrigado, moço!".
 Josep vira (RIGHT, 0.25) — reage/observa o Andrey indo.
 
 
  4 - doInOrder (Confusão e Partida)
+
 Andrey vira (RIGHT, 4.0) — gira confuso, "perdendo" o rumo.
 Andrey move FORWARD (10.0) — segue andando mesmo assim.
 
 
  5 - doInOrder (Comentário final)
+
 Josep diz "Ele sempre faz isso! Ha ha!".
+
 
 # 3) Projeto Alice POO
 <img width="640" height="360" alt="thumbnail" src="https://github.com/user-attachments/assets/144f5c12-c99e-4527-ba48-30f60b70f36e" />
