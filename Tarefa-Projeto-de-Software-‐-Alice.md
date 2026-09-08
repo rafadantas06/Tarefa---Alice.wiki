@@ -21,18 +21,31 @@ Objetos (Instâncias): Josep e Andrey (da classe Personagem).
 Sequência Lógica (myFirstMethod):
 
 doInOrder (Orientação inicial)
+
 Josep vira (LEFT, 0.25) — se ajustando na cena.
+
 Andrey vira (RIGHT, 0.25) — fica de frente para o Josep.
+
 doInOrder (Pergunta e Resposta)
+
 Andrey diz "Olá, você sabe onde é a padaria?".
+
 Josep diz "Pegue em frente na próxima direita!".
+
 doInOrder (Agradecimento)
+
 Andrey diz "Ahh OK, obrigado, moço!".
+
 Josep vira (RIGHT, 0.25) — reage/observa o Andrey indo.
+
 doInOrder (Confusão e Partida)
+
 Andrey vira (RIGHT, 4.0) — gira confuso, "perdendo" o rumo.
+
 Andrey move FORWARD (10.0) — segue andando mesmo assim.
+
 doInOrder (Comentário final)
+
 Josep diz "Ele sempre faz isso! Ha ha!".
 
 
