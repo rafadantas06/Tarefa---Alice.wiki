@@ -25,15 +25,18 @@ Josep vira (LEFT, 0.25) — se ajustando na cena.
 
 Andrey vira (RIGHT, 0.25) — fica de frente para o Josep.
 
+
  2 - doInOrder (Pergunta e Resposta)
 Andrey diz "Olá, você sabe onde é a padaria?".
 
 Josep diz "Pegue em frente na próxima direita!".
 
+
  3 -doInOrder (Agradecimento)
 Andrey diz "Ahh OK, obrigado, moço!".
 
 Josep vira (RIGHT, 0.25) — reage/observa o Andrey indo.
+
 
  4 - doInOrder (Confusão e Partida)
 Andrey vira (RIGHT, 4.0) — gira confuso, "perdendo" o rumo.
