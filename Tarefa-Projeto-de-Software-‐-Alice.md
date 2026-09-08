@@ -20,19 +20,24 @@ Configuração (Setup):
 
 Sequência Lógica (myFirstMethod):
 
-doInOrder (Orientação inicial)
+ 1 - doInOrder (Orientação inicial) 
 Josep vira (LEFT, 0.25) — se ajustando na cena.
 Andrey vira (RIGHT, 0.25) — fica de frente para o Josep.
-doInOrder (Pergunta e Resposta)
+
+ 2 - doInOrder (Pergunta e Resposta)
 Andrey diz "Olá, você sabe onde é a padaria?".
 Josep diz "Pegue em frente na próxima direita!".
-doInOrder (Agradecimento)
+
+ 3 -doInOrder (Agradecimento)
 Andrey diz "Ahh OK, obrigado, moço!".
 Josep vira (RIGHT, 0.25) — reage/observa o Andrey indo.
-doInOrder (Confusão e Partida)
+
+ 4 - doInOrder (Confusão e Partida)
 Andrey vira (RIGHT, 4.0) — gira confuso, "perdendo" o rumo.
 Andrey move FORWARD (10.0) — segue andando mesmo assim.
-doInOrder (Comentário final)
+
+
+ 5 - doInOrder (Comentário final)
 Josep diz "Ele sempre faz isso! Ha ha!".
 
 # 3) Projeto Alice POO
