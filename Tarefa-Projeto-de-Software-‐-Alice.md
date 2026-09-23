@@ -7,8 +7,8 @@ Integrantes do grupo:
 WIKI contendo itens da entrega pedidos na tarefa de Projeto de Software no Alice 3
 
 # 1) Storyboard
-### Roteiro
-## 1. Roteiro (Storyboard)
+
+## Roteiro
 
 ### Cena 1 – A pergunta
 
