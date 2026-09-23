@@ -43,15 +43,6 @@ Com Andrey já distante, Josep comenta a situação rindo, encerrando a animaç�
 "Ele sempre faz isso! Ha ha!"
 
 
-## 2. Planejamento da Implementação
-
-A animação será desenvolvida no Alice 3 utilizando dois personagens: um garoto de terno e um personagem de boné vermelho. Primeiro, o personagem de boné irá perguntar onde fica a padaria. Em seguida, o garoto irá orientá-lo sobre o caminho. Depois, o personagem de boné agradecerá, sairá girando em direção à padaria e, por fim, o garoto comentará o acontecido rindo.
-
-Durante a implementação, o cenário foi composto por um terreno aberto e por uma construção de pedra ao fundo, que representa a padaria, por serem os elementos disponíveis na galeria do Alice 3.
-
-Para realizar a animação, serão utilizados recursos de fala (balões de diálogo), movimentação (o personagem de boné se afastando em direção à construção ao fundo) e rotação (o giro do personagem na cena 4 e a mudança de direção dos personagens).
-
-
 <img width="1500" height="1266" alt="WhatsApp Image 2026-09-07 at 18 26 06" src="https://github.com/user-attachments/assets/6717b807-7137-401a-ac30-d951930cd2e0" />
 
 # 2) Planejamento de Implementação
